@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analog Clock with Time Zones</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <canvas id="myCanvas" width="400" height="400"></canvas>
+  <div>
+    <button onclick="switchTimeZone('local')">Local Time</button>
+    <button onclick="switchTimeZone('UTC')">UTC</button>
+    <button onclick="switchTimeZone('New York')">New York (EST)</button>
+    <button onclick="switchTimeZone('London')">London (GMT)</button>
+    <button onclick="switchTimeZone('Tokyo')">Tokyo (JST)</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
